@@ -1,0 +1,33 @@
+{
+  "name": "himachali-chulha",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "prebuild": "node scripts/build-menu-pdf.mjs",
+    "start": "next start",
+    "menu:pdf": "node scripts/build-menu-pdf.mjs",
+    "check": "node scripts/check-placeholders.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "motion": "^14.14.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "type": "module"
+}

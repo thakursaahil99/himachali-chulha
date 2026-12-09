@@ -22,7 +22,7 @@ export const site = {
   name: "Himachali Chulha",
   tagline: "Good food. Good people. Always.",
   /** TODO: switch to your custom domain once connected (no trailing slash). */
-  url: "https://plateau-peach.vercel.app",
+  url: "https://himachali-chulha.vercel.app",
 
   // TODO: your city, e.g. "Chandigarh" — shown in the hero, <title> and story.
   city: "[City]",
